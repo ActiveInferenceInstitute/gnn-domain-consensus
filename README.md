@@ -4,7 +4,7 @@
 
 Daniel Ari Friedman · Active Inference Institute · [daniel@activeinference.institute](mailto:daniel@activeinference.institute)
 
-**Preprint** · [DOI 10.5281/zenodo.25581604](https://doi.org/10.5281/zenodo.25581604) · [Concept DOI 10.5281/zenodo.25579914](https://doi.org/10.5281/zenodo.25579914) · [Zenodo record 25581604](https://zenodo.org/records/25581604) · [Source release v2026.12.23.1](https://github.com/ActiveInferenceInstitute/gnn-domain-consensus/releases/tag/v2026.12.23.1) · [Offline HTML](paper/gnn-domain-consensus.html) · [Source on main](https://github.com/ActiveInferenceInstitute/gnn-domain-consensus/tree/main)
+**Preprint** · [DOI 10.5281/zenodo.25581604](https://doi.org/10.5281/zenodo.25581604) · [Concept DOI 10.5281/zenodo.25579914](https://doi.org/10.5281/zenodo.25579914) · [Zenodo record 25581604](https://zenodo.org/records/25581604) · [alphaXiv AI Track discussion](https://www.alphaxiv.org/abs/2612.distributed-consensus-delay-local-observer) · [Source release v2026.12.23.1](https://github.com/ActiveInferenceInstitute/gnn-domain-consensus/releases/tag/v2026.12.23.1) · [Offline HTML](paper/gnn-domain-consensus.html) · [Source on main](https://github.com/ActiveInferenceInstitute/gnn-domain-consensus/tree/main)
 
 **Status: published research preprint; DOI [10.5281/zenodo.25581604](https://doi.org/10.5281/zenodo.25581604) · Source release [v2026.12.23.1](https://github.com/ActiveInferenceInstitute/gnn-domain-consensus/tree/v2026.12.23.1).** Publication-ready manuscript for Distributed consensus under delay in the Active Inference Institute GNN domain series, with the verified pilot code, pinned evidence, tests, historical receipt, six-chapter manuscript and tracked PDF, HTML and offline receipt.
 

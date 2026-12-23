@@ -1,4 +1,9 @@
 {
+  "alphaxiv": {
+    "slug": "2612.distributed-consensus-delay-local-observer",
+    "track": "ai",
+    "url": "https://www.alphaxiv.org/abs/2612.distributed-consensus-delay-local-observer"
+  },
   "alt": "Graphical abstract. What can a local observer know about agreement?. Gate passes: reference local check passes; all predictor distributions Held-out combined mean log score (lower is better): fixed_time Per-pattern nuance: fixed-time is adequate on fast development (.900) and. Scope: Publish a local-view replay that separates an observer’s confidence from protocol guarantees. Keep the protocol unchanged. Forecasting a commit does not certify consensus or replace a formal invariant",
   "category": "Distributed systems",
   "components": {
