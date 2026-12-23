@@ -392,7 +392,7 @@
       },
       "release_boundary": "Local exploratory synthetic three-replica consensus timing pilot only. No remote writes, publication, merge or deposit. No protocol safety or production consensus claim.",
       "schema": "consensus-pilot-protocol/v1",
-      "study": "Deferred Study 18: Distributed consensus under delay"
+      "study": "GNN Research Study 18: Distributed consensus under delay"
     },
     "reference-checks.json": {
       "cases": {
@@ -434,10 +434,10 @@
   },
   "evidence_files_sha256": {
     "analysis.json": "3a5edcc7a6beb8c8b09b1562a368a73278423c2290241439b46f5716f9b87d10",
-    "protocol.json": "4afe23d653bdce99675bc6db43b27de710615c360e0beb35c915fd5c38a2ab19",
+    "protocol.json": "c26da966f5f8c1508a632d401fb98bfc16c87331b1f3041ff472e1c379543f61",
     "reference-checks.json": "f2e92ea8e13894339a5cbd94be8727bc235372f831606de2872b27307e881f83"
   },
-  "evidence_manifest_sha256": "6ddcc47ff4843eb996efc85ca7e2f2ee2101a3dfc7a65082c7f264e1c8cbc641",
+  "evidence_manifest_sha256": "9271f804e02266c8f0da954cd0a9e6f57a9cdbd3af8bdd12a4486e986797858e",
   "study": 18,
   "title": "Distributed consensus under delay"
 }

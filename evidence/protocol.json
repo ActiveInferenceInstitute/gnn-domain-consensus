@@ -43,5 +43,5 @@
   },
   "release_boundary": "Local exploratory synthetic three-replica consensus timing pilot only. No remote writes, publication, merge or deposit. No protocol safety or production consensus claim.",
   "schema": "consensus-pilot-protocol/v1",
-  "study": "Deferred Study 18: Distributed consensus under delay"
+  "study": "GNN Research Study 18: Distributed consensus under delay"
 }
