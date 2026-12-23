@@ -1,0 +1,420 @@
+{
+  "claims": [
+    {
+      "claim_id": "manuscript_value_1",
+      "kind": "number",
+      "value": "2",
+      "source": "evidence/report.md (presentation value)",
+      "source_path": "evidence/report.md",
+      "source_tier": "claim_ledger"
+    },
+    {
+      "claim_id": "manuscript_value_2",
+      "kind": "number",
+      "value": "3",
+      "source": "evidence/report.md (presentation value)",
+      "source_path": "evidence/report.md",
+      "source_tier": "claim_ledger"
+    },
+    {
+      "claim_id": "manuscript_value_3",
+      "kind": "number",
+      "value": "12",
+      "source": "evidence/report.md (presentation value)",
+      "source_path": "evidence/report.md",
+      "source_tier": "claim_ledger"
+    },
+    {
+      "claim_id": "manuscript_value_4",
+      "kind": "number",
+      "value": "13",
+      "source": "evidence/report.md (presentation value)",
+      "source_path": "evidence/report.md",
+      "source_tier": "claim_ledger"
+    },
+    {
+      "claim_id": "manuscript_value_5",
+      "kind": "number",
+      "value": "0",
+      "source": "evidence/report.md (presentation value)",
+      "source_path": "evidence/report.md",
+      "source_tier": "claim_ledger"
+    },
+    {
+      "claim_id": "manuscript_value_6",
+      "kind": "number",
+      "value": "25",
+      "source": "evidence/report.md (presentation value)",
+      "source_path": "evidence/report.md",
+      "source_tier": "claim_ledger"
+    },
+    {
+      "claim_id": "manuscript_value_7",
+      "kind": "number",
+      "value": "1",
+      "source": "evidence/report.md (presentation value)",
+      "source_path": "evidence/report.md",
+      "source_tier": "claim_ledger"
+    },
+    {
+      "claim_id": "manuscript_value_8",
+      "kind": "number",
+      "value": "4",
+      "source": "evidence/report.md (presentation value)",
+      "source_path": "evidence/report.md",
+      "source_tier": "claim_ledger"
+    },
+    {
+      "claim_id": "manuscript_value_9",
+      "kind": "number",
+      "value": "7",
+      "source": "evidence/report.md (presentation value)",
+      "source_path": "evidence/report.md",
+      "source_tier": "claim_ledger"
+    },
+    {
+      "claim_id": "manuscript_value_10",
+      "kind": "number",
+      "value": "80",
+      "source": "evidence/report.md (presentation value)",
+      "source_path": "evidence/report.md",
+      "source_tier": "claim_ledger"
+    },
+    {
+      "claim_id": "manuscript_value_11",
+      "kind": "number",
+      "value": "20",
+      "source": "evidence/report.md (presentation value)",
+      "source_path": "evidence/report.md",
+      "source_tier": "claim_ledger"
+    },
+    {
+      "claim_id": "manuscript_value_12",
+      "kind": "number",
+      "value": "8",
+      "source": "evidence/report.md (presentation value)",
+      "source_path": "evidence/report.md",
+      "source_tier": "claim_ledger"
+    },
+    {
+      "claim_id": "manuscript_value_13",
+      "kind": "number",
+      "value": "10",
+      "source": "evidence/report.md (presentation value)",
+      "source_path": "evidence/report.md",
+      "source_tier": "claim_ledger"
+    },
+    {
+      "claim_id": "manuscript_value_14",
+      "kind": "number",
+      "value": "128",
+      "source": "evidence/report.md (presentation value)",
+      "source_path": "evidence/report.md",
+      "source_tier": "claim_ledger"
+    },
+    {
+      "claim_id": "manuscript_value_15",
+      "kind": "number",
+      "value": "1536",
+      "source": "evidence/report.md (presentation value)",
+      "source_path": "evidence/report.md",
+      "source_tier": "claim_ledger"
+    },
+    {
+      "claim_id": "manuscript_value_16",
+      "kind": "number",
+      "value": "5",
+      "source": "evidence/report.md (presentation value)",
+      "source_path": "evidence/report.md",
+      "source_tier": "claim_ledger"
+    },
+    {
+      "claim_id": "manuscript_value_17",
+      "kind": "number",
+      "value": "0.0",
+      "source": "evidence/report.md (presentation value)",
+      "source_path": "evidence/report.md",
+      "source_tier": "claim_ledger"
+    },
+    {
+      "claim_id": "manuscript_value_18",
+      "kind": "number",
+      "value": "14.155",
+      "source": "evidence/report.md (presentation value)",
+      "source_path": "evidence/report.md",
+      "source_tier": "claim_ledger"
+    },
+    {
+      "claim_id": "manuscript_value_19",
+      "kind": "number",
+      "value": "2.069",
+      "source": "evidence/report.md (presentation value)",
+      "source_path": "evidence/report.md",
+      "source_tier": "claim_ledger"
+    },
+    {
+      "claim_id": "manuscript_value_20",
+      "kind": "number",
+      "value": "1.713",
+      "source": "evidence/report.md (presentation value)",
+      "source_path": "evidence/report.md",
+      "source_tier": "claim_ledger"
+    },
+    {
+      "claim_id": "manuscript_value_21",
+      "kind": "number",
+      "value": "900",
+      "source": "evidence/report.md (presentation value)",
+      "source_path": "evidence/report.md",
+      "source_tier": "claim_ledger"
+    },
+    {
+      "claim_id": "manuscript_value_22",
+      "kind": "number",
+      "value": "1.018",
+      "source": "evidence/report.md (presentation value)",
+      "source_path": "evidence/report.md",
+      "source_tier": "claim_ledger"
+    },
+    {
+      "claim_id": "manuscript_value_23",
+      "kind": "number",
+      "value": "1.686",
+      "source": "evidence/report.md (presentation value)",
+      "source_path": "evidence/report.md",
+      "source_tier": "claim_ledger"
+    },
+    {
+      "claim_id": "manuscript_value_24",
+      "kind": "number",
+      "value": "20.723",
+      "source": "evidence/report.md (presentation value)",
+      "source_path": "evidence/report.md",
+      "source_tier": "claim_ledger"
+    },
+    {
+      "claim_id": "manuscript_value_25",
+      "kind": "number",
+      "value": "1.759",
+      "source": "evidence/report.md (presentation value)",
+      "source_path": "evidence/report.md",
+      "source_tier": "claim_ledger"
+    },
+    {
+      "claim_id": "manuscript_value_26",
+      "kind": "number",
+      "value": "1.695",
+      "source": "evidence/report.md (presentation value)",
+      "source_path": "evidence/report.md",
+      "source_tier": "claim_ledger"
+    },
+    {
+      "claim_id": "manuscript_value_27",
+      "kind": "number",
+      "value": "1.956",
+      "source": "evidence/report.md (presentation value)",
+      "source_path": "evidence/report.md",
+      "source_tier": "claim_ledger"
+    },
+    {
+      "claim_id": "manuscript_value_28",
+      "kind": "number",
+      "value": "2.448",
+      "source": "evidence/report.md (presentation value)",
+      "source_path": "evidence/report.md",
+      "source_tier": "claim_ledger"
+    },
+    {
+      "claim_id": "manuscript_value_29",
+      "kind": "number",
+      "value": "100",
+      "source": "evidence/report.md (presentation value)",
+      "source_path": "evidence/report.md",
+      "source_tier": "claim_ledger"
+    },
+    {
+      "claim_id": "manuscript_value_30",
+      "kind": "number",
+      "value": "18",
+      "source": "evidence/report.md (presentation value)",
+      "source_path": "evidence/report.md",
+      "source_tier": "claim_ledger"
+    },
+    {
+      "claim_id": "manuscript_value_31",
+      "kind": "number",
+      "value": "2019",
+      "source": "evidence/report.md (presentation value)",
+      "source_path": "evidence/report.md",
+      "source_tier": "claim_ledger"
+    },
+    {
+      "claim_id": "manuscript_value_32",
+      "kind": "number",
+      "value": "2018",
+      "source": "evidence/report.md (presentation value)",
+      "source_path": "evidence/report.md",
+      "source_tier": "claim_ledger"
+    },
+    {
+      "claim_id": "manuscript_value_33",
+      "kind": "number",
+      "value": "0.5",
+      "source": "evidence/report.md (presentation value)",
+      "source_path": "evidence/report.md",
+      "source_tier": "claim_ledger"
+    },
+    {
+      "claim_id": "manuscript_value_34",
+      "kind": "number",
+      "value": "0.0e+00",
+      "source": "evidence/report.md (presentation value)",
+      "source_path": "evidence/report.md",
+      "source_tier": "claim_ledger"
+    },
+    {
+      "claim_id": "manuscript_value_35",
+      "kind": "number",
+      "value": "0.900",
+      "source": "evidence/report.md (presentation value)",
+      "source_path": "evidence/report.md",
+      "source_tier": "claim_ledger"
+    },
+    {
+      "claim_id": "manuscript_value_36",
+      "kind": "number",
+      "value": "1.575",
+      "source": "evidence/report.md (presentation value)",
+      "source_path": "evidence/report.md",
+      "source_tier": "claim_ledger"
+    },
+    {
+      "claim_id": "manuscript_value_37",
+      "kind": "number",
+      "value": "2.0",
+      "source": "evidence/report.md (presentation value)",
+      "source_path": "evidence/report.md",
+      "source_tier": "claim_ledger"
+    },
+    {
+      "claim_id": "manuscript_value_38",
+      "kind": "number",
+      "value": "1.336",
+      "source": "evidence/report.md (presentation value)",
+      "source_path": "evidence/report.md",
+      "source_tier": "claim_ledger"
+    },
+    {
+      "claim_id": "manuscript_value_39",
+      "kind": "number",
+      "value": "4.0",
+      "source": "evidence/report.md (presentation value)",
+      "source_path": "evidence/report.md",
+      "source_tier": "claim_ledger"
+    },
+    {
+      "claim_id": "manuscript_value_40",
+      "kind": "number",
+      "value": "1.803",
+      "source": "evidence/report.md (presentation value)",
+      "source_path": "evidence/report.md",
+      "source_tier": "claim_ledger"
+    },
+    {
+      "claim_id": "manuscript_value_41",
+      "kind": "number",
+      "value": "3.14",
+      "source": "evidence/report.md (presentation value)",
+      "source_path": "evidence/report.md",
+      "source_tier": "claim_ledger"
+    },
+    {
+      "claim_id": "manuscript_value_42",
+      "kind": "number",
+      "value": "3.15",
+      "source": "evidence/report.md (presentation value)",
+      "source_path": "evidence/report.md",
+      "source_tier": "claim_ledger"
+    },
+    {
+      "claim_id": "manuscript_value_43",
+      "kind": "number",
+      "value": "30248e8722",
+      "source": "evidence/report.md (presentation value)",
+      "source_path": "evidence/report.md",
+      "source_tier": "claim_ledger"
+    },
+    {
+      "claim_id": "manuscript_value_44",
+      "kind": "number",
+      "value": "73227",
+      "source": "evidence/report.md (presentation value)",
+      "source_path": "evidence/report.md",
+      "source_tier": "claim_ledger"
+    },
+    {
+      "claim_id": "manuscript_value_45",
+      "kind": "number",
+      "value": "090829",
+      "source": "evidence/report.md (presentation value)",
+      "source_path": "evidence/report.md",
+      "source_tier": "claim_ledger"
+    },
+    {
+      "claim_id": "manuscript_value_46",
+      "kind": "number",
+      "value": "57e913",
+      "source": "evidence/report.md (presentation value)",
+      "source_path": "evidence/report.md",
+      "source_tier": "claim_ledger"
+    },
+    {
+      "claim_id": "manuscript_value_47",
+      "kind": "number",
+      "value": "517",
+      "source": "evidence/report.md (presentation value)",
+      "source_path": "evidence/report.md",
+      "source_tier": "claim_ledger"
+    },
+    {
+      "claim_id": "manuscript_value_48",
+      "kind": "number",
+      "value": "6",
+      "source": "evidence/report.md (presentation value)",
+      "source_path": "evidence/report.md",
+      "source_tier": "claim_ledger"
+    },
+    {
+      "claim_id": "manuscript_value_49",
+      "kind": "number",
+      "value": "-256",
+      "source": "evidence/report.md (presentation value)",
+      "source_path": "evidence/report.md",
+      "source_tier": "claim_ledger"
+    },
+    {
+      "claim_id": "manuscript_value_50",
+      "kind": "number",
+      "value": "2016",
+      "source": "evidence/report.md (presentation value)",
+      "source_path": "evidence/report.md",
+      "source_tier": "claim_ledger"
+    },
+    {
+      "claim_id": "manuscript_value_51",
+      "kind": "number",
+      "value": "3.13",
+      "source": "evidence/report.md (presentation value)",
+      "source_path": "evidence/report.md",
+      "source_tier": "claim_ledger"
+    },
+    {
+      "claim_id": "manuscript_value_52",
+      "kind": "number",
+      "value": "256",
+      "source": "evidence/report.md (presentation value)",
+      "source_path": "evidence/report.md",
+      "source_tier": "claim_ledger"
+    }
+  ]
+}

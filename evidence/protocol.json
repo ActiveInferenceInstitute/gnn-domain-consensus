@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-22",
+  "gate_checks": "three-replica reference replay passes known commit and no-commit cases with local observations; all predictor distributions sum to 1; all log scores finite; deterministic replay.",
+  "limitations": [
+    "Synthetic three-replica leader/follower timing abstraction, not a full Raft or network protocol simulation.",
+    "Probes sample network latency independently from the same delay pattern; they do not inspect uncommitted follower state.",
+    "Only one leader/entry/quorum at a time; no elections, log divergence, partitions over time or safety proof.",
+    "Four delay patterns with 16-step horizon; no real cluster trace."
+  ],
+  "predictors": {
+    "empirical_poll2": "2 latency probes from current delay pattern, smoothed empirical delay distribution, min-of-two commit-time convolution; 2 messages",
+    "empirical_poll4": "same with 4 probes; 4 messages",
+    "fixed_time": "frozen development-fast commit-time distribution; 0 probe messages",
+    "outcome_bins": [
+      1,
+      12,
+      13
+    ],
+    "probe_prior_strength": 0.5,
+    "score": "negative log probability assigned to the sealed protocol outcome (commit tick 1..12 or no-commit)"
+  },
+  "reference_protocol": {
+    "commit_rule": "leader appends at tick 0; commits at earliest follower ack time when leader + one follower (quorum 2/3) hold entry; no ack within horizon is no-commit",
+    "delay_patterns": {
+      "burst_tail": "80% uniform {1,2,3}, 20% uniform {8,9,10}",
+      "fast": "follower delay uniform {1,2,3}",
+      "partition": "both followers unavailable (no ack within horizon)",
+      "slow": "follower delay uniform {4,5,6,7}"
+    },
+    "development_pattern": "fast",
+    "held_out_patterns": [
+      "slow",
+      "burst_tail",
+      "partition"
+    ],
+    "horizon_ticks": 12,
+    "local_observation_boundary": "leader sees own log and received follower acknowledgments only; reference replay checks known commit and no-commit cases",
+    "no_commit_bin": 13,
+    "quorum": 2,
+    "replicas": 3,
+    "seed_base": 18100,
+    "worlds_per_pattern": 128
+  },
+  "release_boundary": "Local exploratory synthetic three-replica consensus timing pilot only. No remote writes, publication, merge or deposit. No protocol safety or production consensus claim.",
+  "schema": "consensus-pilot-protocol/v1",
+  "study": "Deferred Study 18: Distributed consensus under delay"
+}
