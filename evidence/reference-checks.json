@@ -1,0 +1,37 @@
+{
+  "cases": {
+    "known_commit_2_5": {
+      "ack_count": 2,
+      "commit_time": 2,
+      "delays": [
+        2,
+        5
+      ],
+      "local_log_entries": 1,
+      "no_commit_by_horizon": 0
+    },
+    "known_commit_none_3": {
+      "ack_count": 1,
+      "commit_time": 3,
+      "delays": [
+        null,
+        3
+      ],
+      "local_log_entries": 1,
+      "no_commit_by_horizon": 0
+    },
+    "known_no_commit": {
+      "ack_count": 0,
+      "commit_time": null,
+      "delays": [
+        null,
+        null
+      ],
+      "local_log_entries": 1,
+      "no_commit_by_horizon": 1
+    }
+  },
+  "known_commit_passed": true,
+  "known_no_commit_passed": true,
+  "local_observations_only": true
+}
