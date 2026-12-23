@@ -1,0 +1,150 @@
+{
+  "title": "Distributed consensus under delay: what can a local observer know about agreement?",
+  "question": "What can a local observer know about agreement?",
+  "slug": "consensus",
+  "category": "Distributed systems",
+  "headlines": [
+    "Gate passes: reference local check passes; all predictor distributions",
+    "Held-out combined mean log score (lower is better): fixed_time",
+    "Per-pattern nuance: fixed-time is adequate on fast development (.900) and"
+  ],
+  "design": {
+    "data": "Three-replica leader/follower timing abstraction (quorum 2/3, horizon 12 Reference replay uses leader-local observations only (own log + received",
+    "mechanism": "An observer infers progress and message delay from local terms, acknowledgments and elapsed time. Wait, request a status update or issue a forecast. Prefer calibrated estimates with few messages.",
+    "comparison": "Use a reference protocol simulator for the true commit trace. Compare fixed-time and empirical-latency predictors on commit-time log score and messages per estimate. Hold out delay patterns.",
+    "gate": "Proceed once the three-replica reference log passes a known commit and no-commit replay using only local observations. Defer expansion if the forecast trace violates intervention budgets or the truth oracle disagrees with the prot"
+  },
+  "gate_lines": [
+    "all_log_scores_finite: True",
+    "distributions_normalized: True",
+    "fixed_time_matches_dev_distribution_sum: 1.0",
+    "max_distribution_sum_error: 0.0",
+    "pilot_gate_satisfied: True",
+    "reference_local_check_passed: True",
+    "rows: 1536"
+  ],
+  "footer": "Publish a local-view replay that separates an observer’s confidence from protocol guarantees. Keep the protocol unchanged. Forecasting a commit does not certify consensus or replace a formal invariant",
+  "alt": "Graphical abstract. What can a local observer know about agreement?. Gate passes: reference local check passes; all predictor distributions Held-out combined mean log score (lower is better): fixed_time Per-pattern nuance: fixed-time is adequate on fast development (.900) and. Scope: Publish a local-view replay that separates an observer’s confidence from protocol guarantees. Keep the protocol unchanged. Forecasting a commit does not certify consensus or replace a formal invariant",
+  "primary": {
+    "heading": "Held-out patterns combined",
+    "header": [
+      "Predictor",
+      "Mean log score",
+      "Mean messages per estimate"
+    ],
+    "rows": [
+      [
+        "fixed_time",
+        "14.155",
+        "0.0"
+      ],
+      [
+        "empirical_poll2",
+        "2.069",
+        "2.0"
+      ],
+      [
+        "empirical_poll4",
+        "1.713",
+        "4.0"
+      ]
+    ]
+  },
+  "secondary": {
+    "heading": "Commit-time log score and messages per estimate (mean over 128 worlds per pattern)",
+    "header": [
+      "Pattern",
+      "Split",
+      "Predictor",
+      "Mean log score",
+      "Mean messages"
+    ],
+    "rows": [
+      [
+        "fast",
+        "development",
+        "fixed_time",
+        "0.900",
+        "0.0"
+      ],
+      [
+        "fast",
+        "development",
+        "empirical_poll2",
+        "1.575",
+        "2.0"
+      ],
+      [
+        "fast",
+        "development",
+        "empirical_poll4",
+        "1.336",
+        "4.0"
+      ],
+      [
+        "slow",
+        "held_out",
+        "fixed_time",
+        "20.723",
+        "0.0"
+      ],
+      [
+        "slow",
+        "held_out",
+        "empirical_poll2",
+        "1.956",
+        "2.0"
+      ],
+      [
+        "slow",
+        "held_out",
+        "empirical_poll4",
+        "1.759",
+        "4.0"
+      ],
+      [
+        "burst_tail",
+        "held_out",
+        "fixed_time",
+        "1.018",
+        "0.0"
+      ],
+      [
+        "burst_tail",
+        "held_out",
+        "empirical_poll2",
+        "1.803",
+        "2.0"
+      ],
+      [
+        "burst_tail",
+        "held_out",
+        "empirical_poll4",
+        "1.686",
+        "4.0"
+      ],
+      [
+        "partition",
+        "held_out",
+        "fixed_time",
+        "20.723",
+        "0.0"
+      ],
+      [
+        "partition",
+        "held_out",
+        "empirical_poll2",
+        "2.448",
+        "2.0"
+      ],
+      [
+        "partition",
+        "held_out",
+        "empirical_poll4",
+        "1.695",
+        "4.0"
+      ]
+    ]
+  },
+  "short": "consensus"
+}

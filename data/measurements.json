@@ -1,0 +1,443 @@
+{
+  "derived": {
+    "rank": 18,
+    "tests": 3
+  },
+  "evidence": {
+    "analysis.json": {
+      "by_pattern": {
+        "burst_tail": {
+          "pairwise": {
+            "empirical_poll2_minus_fixed_time": {
+              "log_score": {
+                "mean_difference_left_minus_right": 0.785215934,
+                "seeds_left_higher": 113,
+                "seeds_left_lower": 15,
+                "seeds_tied": 0
+              },
+              "messages": {
+                "mean_difference_left_minus_right": 2.0,
+                "seeds_left_higher": 128,
+                "seeds_left_lower": 0,
+                "seeds_tied": 0
+              }
+            },
+            "empirical_poll4_minus_empirical_poll2": {
+              "log_score": {
+                "mean_difference_left_minus_right": -0.11702965,
+                "seeds_left_higher": 78,
+                "seeds_left_lower": 50,
+                "seeds_tied": 0
+              },
+              "messages": {
+                "mean_difference_left_minus_right": 2.0,
+                "seeds_left_higher": 128,
+                "seeds_left_lower": 0,
+                "seeds_tied": 0
+              }
+            },
+            "empirical_poll4_minus_fixed_time": {
+              "log_score": {
+                "mean_difference_left_minus_right": 0.668186283,
+                "seeds_left_higher": 107,
+                "seeds_left_lower": 21,
+                "seeds_tied": 0
+              },
+              "messages": {
+                "mean_difference_left_minus_right": 4.0,
+                "seeds_left_higher": 128,
+                "seeds_left_lower": 0,
+                "seeds_tied": 0
+              }
+            }
+          },
+          "policies": {
+            "empirical_poll2": {
+              "mean_log_score": 1.803463158,
+              "mean_messages": 2.0,
+              "mean_probability_assigned": 0.1933391,
+              "n": 128
+            },
+            "empirical_poll4": {
+              "mean_log_score": 1.686433507,
+              "mean_messages": 4.0,
+              "mean_probability_assigned": 0.227820295,
+              "n": 128
+            },
+            "fixed_time": {
+              "mean_log_score": 1.018247224,
+              "mean_messages": 0.0,
+              "mean_probability_assigned": 0.406249996,
+              "n": 128
+            }
+          },
+          "split": "held_out"
+        },
+        "fast": {
+          "pairwise": {
+            "empirical_poll2_minus_fixed_time": {
+              "log_score": {
+                "mean_difference_left_minus_right": 0.675194932,
+                "seeds_left_higher": 116,
+                "seeds_left_lower": 12,
+                "seeds_tied": 0
+              },
+              "messages": {
+                "mean_difference_left_minus_right": 2.0,
+                "seeds_left_higher": 128,
+                "seeds_left_lower": 0,
+                "seeds_tied": 0
+              }
+            },
+            "empirical_poll4_minus_empirical_poll2": {
+              "log_score": {
+                "mean_difference_left_minus_right": -0.238263968,
+                "seeds_left_higher": 53,
+                "seeds_left_lower": 75,
+                "seeds_tied": 0
+              },
+              "messages": {
+                "mean_difference_left_minus_right": 2.0,
+                "seeds_left_higher": 128,
+                "seeds_left_lower": 0,
+                "seeds_tied": 0
+              }
+            },
+            "empirical_poll4_minus_fixed_time": {
+              "log_score": {
+                "mean_difference_left_minus_right": 0.436930964,
+                "seeds_left_higher": 91,
+                "seeds_left_lower": 37,
+                "seeds_tied": 0
+              },
+              "messages": {
+                "mean_difference_left_minus_right": 4.0,
+                "seeds_left_higher": 128,
+                "seeds_left_lower": 0,
+                "seeds_tied": 0
+              }
+            }
+          },
+          "policies": {
+            "empirical_poll2": {
+              "mean_log_score": 1.574701935,
+              "mean_messages": 2.0,
+              "mean_probability_assigned": 0.249567474,
+              "n": 128
+            },
+            "empirical_poll4": {
+              "mean_log_score": 1.336437967,
+              "mean_messages": 4.0,
+              "mean_probability_assigned": 0.304421769,
+              "n": 128
+            },
+            "fixed_time": {
+              "mean_log_score": 0.899507003,
+              "mean_messages": 0.0,
+              "mean_probability_assigned": 0.447916662,
+              "n": 128
+            }
+          },
+          "split": "development"
+        },
+        "partition": {
+          "pairwise": {
+            "empirical_poll2_minus_fixed_time": {
+              "log_score": {
+                "mean_difference_left_minus_right": -18.275714984,
+                "seeds_left_higher": 0,
+                "seeds_left_lower": 128,
+                "seeds_tied": 0
+              },
+              "messages": {
+                "mean_difference_left_minus_right": 2.0,
+                "seeds_left_higher": 128,
+                "seeds_left_lower": 0,
+                "seeds_tied": 0
+              }
+            },
+            "empirical_poll4_minus_empirical_poll2": {
+              "log_score": {
+                "mean_difference_left_minus_right": -0.752955142,
+                "seeds_left_higher": 0,
+                "seeds_left_lower": 128,
+                "seeds_tied": 0
+              },
+              "messages": {
+                "mean_difference_left_minus_right": 2.0,
+                "seeds_left_higher": 128,
+                "seeds_left_lower": 0,
+                "seeds_tied": 0
+              }
+            },
+            "empirical_poll4_minus_fixed_time": {
+              "log_score": {
+                "mean_difference_left_minus_right": -19.028670126,
+                "seeds_left_higher": 0,
+                "seeds_left_lower": 128,
+                "seeds_tied": 0
+              },
+              "messages": {
+                "mean_difference_left_minus_right": 4.0,
+                "seeds_left_higher": 128,
+                "seeds_left_lower": 0,
+                "seeds_tied": 0
+              }
+            }
+          },
+          "policies": {
+            "empirical_poll2": {
+              "mean_log_score": 2.447550863,
+              "mean_messages": 2.0,
+              "mean_probability_assigned": 0.08650519,
+              "n": 128
+            },
+            "empirical_poll4": {
+              "mean_log_score": 1.694595721,
+              "mean_messages": 4.0,
+              "mean_probability_assigned": 0.183673469,
+              "n": 128
+            },
+            "fixed_time": {
+              "mean_log_score": 20.723265847,
+              "mean_messages": 0.0,
+              "mean_probability_assigned": 1e-09,
+              "n": 128
+            }
+          },
+          "split": "held_out"
+        },
+        "slow": {
+          "pairwise": {
+            "empirical_poll2_minus_fixed_time": {
+              "log_score": {
+                "mean_difference_left_minus_right": -18.767696871,
+                "seeds_left_higher": 0,
+                "seeds_left_lower": 128,
+                "seeds_tied": 0
+              },
+              "messages": {
+                "mean_difference_left_minus_right": 2.0,
+                "seeds_left_higher": 128,
+                "seeds_left_lower": 0,
+                "seeds_tied": 0
+              }
+            },
+            "empirical_poll4_minus_empirical_poll2": {
+              "log_score": {
+                "mean_difference_left_minus_right": -0.196625343,
+                "seeds_left_higher": 69,
+                "seeds_left_lower": 59,
+                "seeds_tied": 0
+              },
+              "messages": {
+                "mean_difference_left_minus_right": 2.0,
+                "seeds_left_higher": 128,
+                "seeds_left_lower": 0,
+                "seeds_tied": 0
+              }
+            },
+            "empirical_poll4_minus_fixed_time": {
+              "log_score": {
+                "mean_difference_left_minus_right": -18.964322214,
+                "seeds_left_higher": 0,
+                "seeds_left_lower": 128,
+                "seeds_tied": 0
+              },
+              "messages": {
+                "mean_difference_left_minus_right": 4.0,
+                "seeds_left_higher": 128,
+                "seeds_left_lower": 0,
+                "seeds_tied": 0
+              }
+            }
+          },
+          "policies": {
+            "empirical_poll2": {
+              "mean_log_score": 1.955568976,
+              "mean_messages": 2.0,
+              "mean_probability_assigned": 0.170739619,
+              "n": 128
+            },
+            "empirical_poll4": {
+              "mean_log_score": 1.758943633,
+              "mean_messages": 4.0,
+              "mean_probability_assigned": 0.207908163,
+              "n": 128
+            },
+            "fixed_time": {
+              "mean_log_score": 20.723265847,
+              "mean_messages": 0.0,
+              "mean_probability_assigned": 1e-09,
+              "n": 128
+            }
+          },
+          "split": "held_out"
+        }
+      },
+      "gate_checks": {
+        "all_log_scores_finite": true,
+        "distributions_normalized": true,
+        "fixed_time_matches_dev_distribution_sum": 1.0,
+        "held_out_patterns": [
+          "slow",
+          "burst_tail",
+          "partition"
+        ],
+        "max_distribution_sum_error": 0.0,
+        "pilot_gate_satisfied": true,
+        "reference_local_check_passed": true,
+        "rows": 1536,
+        "worlds_per_pattern": 128
+      },
+      "held_out_combined": {
+        "empirical_poll2": {
+          "mean_log_score": 2.068860999,
+          "mean_messages": 2.0,
+          "n": 384
+        },
+        "empirical_poll4": {
+          "mean_log_score": 1.713324287,
+          "mean_messages": 4.0,
+          "n": 384
+        },
+        "fixed_time": {
+          "mean_log_score": 14.154926306,
+          "mean_messages": 0.0,
+          "n": 384
+        }
+      },
+      "reference_checks": {
+        "cases": {
+          "known_commit_2_5": {
+            "ack_count": 2,
+            "commit_time": 2,
+            "delays": [
+              2,
+              5
+            ],
+            "local_log_entries": 1,
+            "no_commit_by_horizon": 0
+          },
+          "known_commit_none_3": {
+            "ack_count": 1,
+            "commit_time": 3,
+            "delays": [
+              null,
+              3
+            ],
+            "local_log_entries": 1,
+            "no_commit_by_horizon": 0
+          },
+          "known_no_commit": {
+            "ack_count": 0,
+            "commit_time": null,
+            "delays": [
+              null,
+              null
+            ],
+            "local_log_entries": 1,
+            "no_commit_by_horizon": 1
+          }
+        },
+        "known_commit_passed": true,
+        "known_no_commit_passed": true,
+        "local_observations_only": true
+      },
+      "schema": "consensus-pilot-analysis/v1",
+      "unit_of_analysis": "synthetic commit-time world (128 seeds x 4 delay patterns x 3 predictors)"
+    },
+    "protocol.json": {
+      "date": "2026-12-22",
+      "gate_checks": "three-replica reference replay passes known commit and no-commit cases with local observations; all predictor distributions sum to 1; all log scores finite; deterministic replay.",
+      "limitations": [
+        "Synthetic three-replica leader/follower timing abstraction, not a full Raft or network protocol simulation.",
+        "Probes sample network latency independently from the same delay pattern; they do not inspect uncommitted follower state.",
+        "Only one leader/entry/quorum at a time; no elections, log divergence, partitions over time or safety proof.",
+        "Four delay patterns with 16-step horizon; no real cluster trace."
+      ],
+      "predictors": {
+        "empirical_poll2": "2 latency probes from current delay pattern, smoothed empirical delay distribution, min-of-two commit-time convolution; 2 messages",
+        "empirical_poll4": "same with 4 probes; 4 messages",
+        "fixed_time": "frozen development-fast commit-time distribution; 0 probe messages",
+        "outcome_bins": [
+          1,
+          12,
+          13
+        ],
+        "probe_prior_strength": 0.5,
+        "score": "negative log probability assigned to the sealed protocol outcome (commit tick 1..12 or no-commit)"
+      },
+      "reference_protocol": {
+        "commit_rule": "leader appends at tick 0; commits at earliest follower ack time when leader + one follower (quorum 2/3) hold entry; no ack within horizon is no-commit",
+        "delay_patterns": {
+          "burst_tail": "80% uniform {1,2,3}, 20% uniform {8,9,10}",
+          "fast": "follower delay uniform {1,2,3}",
+          "partition": "both followers unavailable (no ack within horizon)",
+          "slow": "follower delay uniform {4,5,6,7}"
+        },
+        "development_pattern": "fast",
+        "held_out_patterns": [
+          "slow",
+          "burst_tail",
+          "partition"
+        ],
+        "horizon_ticks": 12,
+        "local_observation_boundary": "leader sees own log and received follower acknowledgments only; reference replay checks known commit and no-commit cases",
+        "no_commit_bin": 13,
+        "quorum": 2,
+        "replicas": 3,
+        "seed_base": 18100,
+        "worlds_per_pattern": 128
+      },
+      "release_boundary": "Local exploratory synthetic three-replica consensus timing pilot only. No remote writes, publication, merge or deposit. No protocol safety or production consensus claim.",
+      "schema": "consensus-pilot-protocol/v1",
+      "study": "Deferred Study 18: Distributed consensus under delay"
+    },
+    "reference-checks.json": {
+      "cases": {
+        "known_commit_2_5": {
+          "ack_count": 2,
+          "commit_time": 2,
+          "delays": [
+            2,
+            5
+          ],
+          "local_log_entries": 1,
+          "no_commit_by_horizon": 0
+        },
+        "known_commit_none_3": {
+          "ack_count": 1,
+          "commit_time": 3,
+          "delays": [
+            null,
+            3
+          ],
+          "local_log_entries": 1,
+          "no_commit_by_horizon": 0
+        },
+        "known_no_commit": {
+          "ack_count": 0,
+          "commit_time": null,
+          "delays": [
+            null,
+            null
+          ],
+          "local_log_entries": 1,
+          "no_commit_by_horizon": 1
+        }
+      },
+      "known_commit_passed": true,
+      "known_no_commit_passed": true,
+      "local_observations_only": true
+    }
+  },
+  "evidence_files_sha256": {
+    "analysis.json": "3a5edcc7a6beb8c8b09b1562a368a73278423c2290241439b46f5716f9b87d10",
+    "protocol.json": "4afe23d653bdce99675bc6db43b27de710615c360e0beb35c915fd5c38a2ab19",
+    "reference-checks.json": "f2e92ea8e13894339a5cbd94be8727bc235372f831606de2872b27307e881f83"
+  },
+  "evidence_manifest_sha256": "6ddcc47ff4843eb996efc85ca7e2f2ee2101a3dfc7a65082c7f264e1c8cbc641",
+  "study": 18,
+  "title": "Distributed consensus under delay"
+}

@@ -1,0 +1,12 @@
+test_empirical_smoothing_handles_partition (test_core.ConsensusCoreTests.test_empirical_smoothing_handles_partition) ... ok
+test_fixed_and_empirical_distributions_normalized (test_core.ConsensusCoreTests.test_fixed_and_empirical_distributions_normalized) ... ok
+test_known_reference_replay (test_core.ConsensusCoreTests.test_known_reference_replay) ... ok
+test_outcomes_and_delay_patterns (test_core.ConsensusCoreTests.test_outcomes_and_delay_patterns) ... ok
+test_policy_probe_counts_and_validity (test_core.ConsensusCoreTests.test_policy_probe_counts_and_validity) ... ok
+test_generate_and_verify_evidence (test_study.ConsensusStudyTests.test_generate_and_verify_evidence) ... ok
+test_protocol_declares_held_out_patterns_and_reference_gate (test_study.ConsensusStudyTests.test_protocol_declares_held_out_patterns_and_reference_gate) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.076s
+
+OK
