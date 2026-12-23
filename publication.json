@@ -6,23 +6,23 @@
     "scripts/illustrate.py": "ab8c2eb6fe1b34679ebb71f5356ce0d434910f056100fa8f578f4cd90b7ffd60",
     "scripts/offline.py": "22aa90ea607491b6d07afab285ce9f5f5dd9e580a1dcdcc126ddc1b059ebe614",
     "scripts/register.py": "efc328f0686903e7dfbc3328e950a863ca84a0c932310144fe5095590adfb040",
-    "tests/test_publication.py": "960326fd891588f249f489acbff408ec585b7184250c788f7b90043621d8b722"
+    "tests/test_publication.py": "9323aaf0dfb2016da9161a1e70bb162d1f789f868ebeaeddbb635697c74277d1"
   },
   "concept_doi": "10.5281/zenodo.25579914",
   "conceptrecid": "25579914",
-  "doi": "10.5281/zenodo.25579915",
-  "doi_status": "10.5281/zenodo.25579915",
-  "github_release": "https://github.com/ActiveInferenceInstitute/gnn-domain-consensus/releases/tag/v2026.12.23",
+  "doi": "10.5281/zenodo.25581604",
+  "doi_status": "10.5281/zenodo.25581604",
+  "github_release": "https://github.com/ActiveInferenceInstitute/gnn-domain-consensus/releases/tag/v2026.12.23.1",
   "heading": "What can a local observer know about agreement?",
   "publication_date": "2026-12-23",
   "release_status": "published",
-  "release_tag": "v2026.12.23",
+  "release_tag": "v2026.12.23.1",
   "studies": [
     "Held-out patterns combined",
     "Commit-time log score and messages per estimate (mean over 128 worlds per pattern)"
   ],
   "title": "Distributed consensus under delay: what can a local observer know about agreement?",
   "version": "2026.12.23",
-  "zenodo_record_id": "25579915",
-  "zenodo_record_url": "https://zenodo.org/records/25579915"
+  "zenodo_record_id": "25581604",
+  "zenodo_record_url": "https://zenodo.org/records/25581604"
 }

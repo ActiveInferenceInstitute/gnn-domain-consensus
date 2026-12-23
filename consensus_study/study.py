@@ -49,7 +49,7 @@ def sha256_file(path: Path) -> str:
 def collect_protocol() -> dict[str, Any]:
     return {
         "schema": "consensus-pilot-protocol/v1",
-        "study": "Deferred Study 18: Distributed consensus under delay",
+        "study": "GNN Research Study 18: Distributed consensus under delay",
         "date": "2026-12-22",
         "release_boundary": "Local exploratory synthetic three-replica consensus timing pilot only. No remote writes, publication, merge or deposit. No protocol safety or production consensus claim.",
         "reference_protocol": {
@@ -194,7 +194,7 @@ def write_report(path: Path, analysis: dict[str, Any]) -> None:
     lines = [
         "# Distributed consensus under delay pilot",
         "",
-        "Local exploratory synthetic three-replica timing pilot for Deferred Study 18. No remote write or public release occurred.",
+        "Local exploratory synthetic three-replica timing pilot for GNN Research Study 18. No remote write or public release occurred.",
         "",
         "## Gate checks",
         "",

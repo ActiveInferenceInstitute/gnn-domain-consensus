@@ -1,6 +1,6 @@
 # Distributed consensus under delay pilot
 
-Local exploratory synthetic three-replica timing pilot for Deferred Study 18. No remote write or public release occurred.
+Local exploratory synthetic three-replica timing pilot for GNN Research Study 18. No remote write or public release occurred.
 
 ## Gate checks
 

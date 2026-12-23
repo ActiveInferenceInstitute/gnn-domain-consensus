@@ -1,1 +1,1 @@
-"""Local exploratory pilot for Deferred Study 18 (distributed consensus)."""
+"""Local exploratory pilot for GNN Research Study 18 (distributed consensus)."""

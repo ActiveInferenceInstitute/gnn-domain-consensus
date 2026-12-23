@@ -47,8 +47,8 @@ keywords:
   - "evidence registry"
 identifiers:
   - type: doi
-    value: 10.5281/zenodo.25579915
-    description: "Version DOI for v2026.12.23"
+    value: 10.5281/zenodo.25581604
+    description: "Version DOI for v2026.12.23.1"
   - type: doi
     value: 10.5281/zenodo.25579914
     description: "Concept DOI for the preprint series"
@@ -60,7 +60,7 @@ preferred-citation:
       given-names: Daniel Ari
       affiliation: Active Inference Institute
       orcid: https://orcid.org/0000-0001-6232-9096
-  doi: 10.5281/zenodo.25579915
+  doi: 10.5281/zenodo.25581604
   year: 2026
   version: "2026.12.23"
-  url: https://doi.org/10.5281/zenodo.25579915
+  url: https://doi.org/10.5281/zenodo.25581604

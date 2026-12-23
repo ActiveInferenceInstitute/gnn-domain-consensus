@@ -15,7 +15,7 @@
   partition (20.723) while remaining best on burst_tail (1.018 vs 1.686), showing
   that a well-matched frozen prior can beat polling and that aggressive delay
   shifts break it.
-- **Deferred:** real Raft/network trace, elections, log divergence, partitions
+- **Out of scope:** real Raft/network trace, elections, log divergence, partitions
   over time, correlated probe latency, safety/liveness proof, burst-aware or
   adaptive probe policies.
 - **Boundary:** synthetic protocol only; no remote/public/archive action; prior
