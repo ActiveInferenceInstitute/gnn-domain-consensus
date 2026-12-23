@@ -28,4 +28,8 @@ PYTHON=python3.15 sh run.sh paper
 
 The historical pilot receipt is `verification.json` (schema `gnn-deferred-study-verification/v1`), with logs and test inventory under `verification/`. The paper receipt is `paper/receipt.json`; tracked manuscript artifacts are `paper/gnn-domain-consensus.pdf` and `.html`. Every numerical statement traces to `data/measurements.json` and `data/claim_ledger.json`, generated deterministically from committed evidence and validated by the Template evidence registry. Software and data provenance follow citation and FAIR-data practice [@smith2016software; @wilkinson2016fair; @morris2019simulation].
 
-This is an unreleased research preprint: no DOI is assigned, no release or deposit is claimed, and no peer review is implied. All findings remain bounded by the pilot protocol, limitations and release boundary in `docs/review.md`.
+This is a public research preprint: the version DOI is
+[10.5281/zenodo.25579915](https://doi.org/10.5281/zenodo.25579915), the concept DOI is
+[10.5281/zenodo.25579914](https://doi.org/10.5281/zenodo.25579914), the source release is
+[v2026.12.23](https://github.com/ActiveInferenceInstitute/gnn-domain-consensus/releases/tag/v2026.12.23),
+and no peer review is implied. All findings remain bounded by the pilot protocol, limitations and release boundary in `docs/review.md`.

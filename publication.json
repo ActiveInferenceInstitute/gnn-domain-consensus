@@ -2,18 +2,27 @@
   "alt": "Graphical abstract. What can a local observer know about agreement?. Gate passes: reference local check passes; all predictor distributions Held-out combined mean log score (lower is better): fixed_time Per-pattern nuance: fixed-time is adequate on fast development (.900) and. Scope: Publish a local-view replay that separates an observer’s confidence from protocol guarantees. Keep the protocol unchanged. Forecasting a commit does not certify consensus or replace a formal invariant",
   "category": "Distributed systems",
   "components": {
+    "scripts/check_evidence.py": "e7692b00f759649deff90bc6da4ecc9ead39d83926fffd0c864e7a8fa60cb2a6",
     "scripts/illustrate.py": "ab8c2eb6fe1b34679ebb71f5356ce0d434910f056100fa8f578f4cd90b7ffd60",
     "scripts/offline.py": "22aa90ea607491b6d07afab285ce9f5f5dd9e580a1dcdcc126ddc1b059ebe614",
     "scripts/register.py": "efc328f0686903e7dfbc3328e950a863ca84a0c932310144fe5095590adfb040",
-    "scripts/check_evidence.py": "e7692b00f759649deff90bc6da4ecc9ead39d83926fffd0c864e7a8fa60cb2a6",
-    "tests/test_publication.py": "a0b3da7a5c3e1c05b00799277b77a16dceaa7e27bb70d517fc7151361a826b17"
+    "tests/test_publication.py": "960326fd891588f249f489acbff408ec585b7184250c788f7b90043621d8b722"
   },
+  "concept_doi": "10.5281/zenodo.25579914",
+  "conceptrecid": "25579914",
+  "doi": "10.5281/zenodo.25579915",
+  "doi_status": "10.5281/zenodo.25579915",
+  "github_release": "https://github.com/ActiveInferenceInstitute/gnn-domain-consensus/releases/tag/v2026.12.23",
   "heading": "What can a local observer know about agreement?",
-  "release_status": "unreleased",
+  "publication_date": "2026-12-23",
+  "release_status": "published",
+  "release_tag": "v2026.12.23",
   "studies": [
     "Held-out patterns combined",
     "Commit-time log score and messages per estimate (mean over 128 worlds per pattern)"
   ],
   "title": "Distributed consensus under delay: what can a local observer know about agreement?",
-  "version": "2026.12.23"
+  "version": "2026.12.23",
+  "zenodo_record_id": "25579915",
+  "zenodo_record_url": "https://zenodo.org/records/25579915"
 }
