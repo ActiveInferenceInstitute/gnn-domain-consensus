@@ -4,10 +4,10 @@
     "track": "ai",
     "url": "https://www.alphaxiv.org/abs/2612.distributed-consensus-delay-local-observer"
   },
-  "alt": "Graphical abstract. What can a local observer know about agreement?. Gate passes: reference local check passes; all predictor distributions Held-out combined mean log score (lower is better): fixed_time Per-pattern nuance: fixed-time is adequate on fast development (.900) and. Scope: Publish a local-view replay that separates an observer’s confidence from protocol guarantees. Keep the protocol unchanged. Forecasting a commit does not certify consensus or replace a formal invariant",
+  "alt": "Graphical abstract. What can a local observer know about agreement?. Gate passes: reference local check passes; all predictor distributions Held-out combined mean log score (lower is better): fixed_time Per-pattern nuance: fixed-time is adequate on fast development (.900) and. Scope: Publish a local-view replay that separates an observer\u2019s confidence from protocol guarantees. Keep the protocol unchanged. Forecasting a commit does not certify consensus or replace a formal invariant",
   "category": "Distributed systems",
   "components": {
-    "scripts/check_evidence.py": "e7692b00f759649deff90bc6da4ecc9ead39d83926fffd0c864e7a8fa60cb2a6",
+    "scripts/check_evidence.py": "6c654836144063b294ea0b54ef41d3d04dfe886813f90de5797fccbdeff3af8c",
     "scripts/illustrate.py": "ab8c2eb6fe1b34679ebb71f5356ce0d434910f056100fa8f578f4cd90b7ffd60",
     "scripts/offline.py": "22aa90ea607491b6d07afab285ce9f5f5dd9e580a1dcdcc126ddc1b059ebe614",
     "scripts/register.py": "efc328f0686903e7dfbc3328e950a863ca84a0c932310144fe5095590adfb040",

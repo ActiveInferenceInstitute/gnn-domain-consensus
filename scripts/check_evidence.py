@@ -25,6 +25,13 @@ def main() -> int:
             errors.append(f"missing evidence file {rel}")
         elif sha(path) != expected:
             errors.append(f"evidence hash mismatch {rel}")
+    analysis_path = ROOT / "evidence" / "analysis.json"
+    if not analysis_path.is_file():
+        errors.append("missing evidence file analysis.json")
+    else:
+        gates = json.loads(analysis_path.read_text(encoding="utf-8")).get("gate_checks", {})
+        if gates.get("pilot_gate_satisfied") is not True:
+            errors.append("analysis reports the pilot gate is not satisfied")
     created = str(manifest.get("created_by", ""))
     pkg = created.split(".")[0] if created else ""
     for name, expected in manifest.get("code_files", {}).items():

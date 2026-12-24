@@ -1,7 +1,7 @@
 {
   "derived": {
     "rank": 18,
-    "tests": 3
+    "tests": 4
   },
   "evidence": {
     "analysis.json": {
@@ -437,7 +437,7 @@
     "protocol.json": "c26da966f5f8c1508a632d401fb98bfc16c87331b1f3041ff472e1c379543f61",
     "reference-checks.json": "f2e92ea8e13894339a5cbd94be8727bc235372f831606de2872b27307e881f83"
   },
-  "evidence_manifest_sha256": "9271f804e02266c8f0da954cd0a9e6f57a9cdbd3af8bdd12a4486e986797858e",
+  "evidence_manifest_sha256": "71cd6eb089ec8bb3b6e77842945d7e4a25a874372e61d944d19d561ed9280559",
   "study": 18,
   "title": "Distributed consensus under delay"
 }
