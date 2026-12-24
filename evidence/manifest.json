@@ -2,11 +2,12 @@
   "code_files": {
     "consensus_study/__init__.py": "eb0450857a644df37c84b868a9078ceb3eb8eea801726a3085cbdc48d9f76f42",
     "consensus_study/core.py": "5571610aab2ab947eec5bc03e18f9b77cf72fce3ac2f0cbd6207f7ff22b67ab9",
-    "consensus_study/study.py": "e6aadd259cff5ab0463e2ce1d83f45e95feb08b992a9b6920de6f5604755729e",
+    "consensus_study/study.py": "8ac8f4c076c515ff9ca2383cf17cb88e0158d59bea48b6dfce04e3af892a2e96",
     "run.sh": "8bc32f7396732c23f449875082ae073d864b4a862cd78fb1987d66431e857db0",
     "tests/test_core.py": "d3b64a9d44e0f62b086ceacec8dd40f487b6ea485600239d8475914f7b19562e",
+    "tests/test_evidence.py": "8cbc404d045fef51a5f28f203918e720af47fdb6dbac6a7dd585a6d0ad2b4e67",
     "tests/test_publication.py": "9323aaf0dfb2016da9161a1e70bb162d1f789f868ebeaeddbb635697c74277d1",
-    "tests/test_study.py": "2cd7a4d8ea9fbe704207ca8ebdfdf71c927c458411fe51b09c7d8ee7b78565c4"
+    "tests/test_study.py": "1f8b8d5e58467be1dac49e5953aeec241e38149d4ec53f71c97c2692180dc956"
   },
   "created_by": "consensus_study.study",
   "evidence_files": {

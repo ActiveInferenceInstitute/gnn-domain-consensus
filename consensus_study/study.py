@@ -166,18 +166,27 @@ def summarize(rows: list[dict[str, Any]], reference_checks: dict[str, Any]) -> d
             "mean_messages": round(statistics.fmean(row["messages"] for row in selected), 9),
         }
     max_sum_error = max(abs(row["distribution_sum"] - 1.0) for row in rows)
-    gate = {
-        "reference_local_check_passed": reference_checks["known_commit_passed"]
+    reference_local_check_passed = (
+        reference_checks["known_commit_passed"]
         and reference_checks["known_no_commit_passed"]
-        and reference_checks["local_observations_only"],
+        and reference_checks["local_observations_only"]
+    )
+    distributions_normalized = max_sum_error < 1e-9
+    all_log_scores_finite = all(math.isfinite(row["log_score"]) for row in rows)
+    gate = {
+        "reference_local_check_passed": reference_local_check_passed,
         "worlds_per_pattern": WORLDS_PER_PATTERN,
         "held_out_patterns": list(HELD_OUT_PATTERNS),
         "rows": len(rows),
-        "distributions_normalized": max_sum_error < 1e-9,
+        "distributions_normalized": distributions_normalized,
         "max_distribution_sum_error": round(max_sum_error, 12),
-        "all_log_scores_finite": all(math.isfinite(row["log_score"]) for row in rows),
+        "all_log_scores_finite": all_log_scores_finite,
         "fixed_time_matches_dev_distribution_sum": round(sum(fixed_development_distribution()), 12),
-        "pilot_gate_satisfied": True,
+        # The published verdict is the conjunction of the checks above, never a
+        # constant: a report must not claim the pilot gate passed on its own.
+        "pilot_gate_satisfied": bool(
+            reference_local_check_passed and distributions_normalized and all_log_scores_finite
+        ),
     }
     return {
         "schema": "consensus-pilot-analysis/v1",

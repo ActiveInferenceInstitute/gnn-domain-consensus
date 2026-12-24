@@ -1,4 +1,5 @@
 import json
+import math
 import tempfile
 import unittest
 from pathlib import Path
@@ -37,6 +38,29 @@ class ConsensusStudyTests(unittest.TestCase):
                 self.assertEqual(result["replayed_files"], 5)
             finally:
                 study.EVIDENCE_DIR = old
+
+    def test_gate_verdict_is_the_conjunction_of_its_checks(self):
+        """The published flag must follow the checks; it used to be a constant True."""
+        rows, reference_checks = study.run_all()
+        satisfied = study.summarize(rows, reference_checks)["gate_checks"]
+        self.assertTrue(satisfied["pilot_gate_satisfied"])
+
+        broken_reference = dict(reference_checks, known_commit_passed=False)
+        gate = study.summarize(rows, broken_reference)["gate_checks"]
+        self.assertFalse(gate["reference_local_check_passed"])
+        self.assertFalse(gate["pilot_gate_satisfied"])
+
+        unnormalized = [dict(row) for row in rows]
+        unnormalized[0]["distribution_sum"] = 0.5
+        gate = study.summarize(unnormalized, reference_checks)["gate_checks"]
+        self.assertFalse(gate["distributions_normalized"])
+        self.assertFalse(gate["pilot_gate_satisfied"])
+
+        non_finite = [dict(row) for row in rows]
+        non_finite[0]["log_score"] = math.inf
+        gate = study.summarize(non_finite, reference_checks)["gate_checks"]
+        self.assertFalse(gate["all_log_scores_finite"])
+        self.assertFalse(gate["pilot_gate_satisfied"])
 
 
 if __name__ == "__main__":
