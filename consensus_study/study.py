@@ -76,14 +76,14 @@ def collect_protocol() -> dict[str, Any]:
             "empirical_poll4": "same with 4 probes; 4 messages",
             "probe_prior_strength": 0.5,
             "outcome_bins": [1, HORIZON, NO_COMMIT_BIN],
-            "score": "negative log probability assigned to the sealed protocol outcome (commit tick 1..12 or no-commit)",
+            "score": f"negative log probability assigned to the sealed protocol outcome (commit tick 1..{HORIZON} or no-commit)",
         },
         "gate_checks": "three-replica reference replay passes known commit and no-commit cases with local observations; all predictor distributions sum to 1; all log scores finite; deterministic replay.",
         "limitations": [
             "Synthetic three-replica leader/follower timing abstraction, not a full Raft or network protocol simulation.",
             "Probes sample network latency independently from the same delay pattern; they do not inspect uncommitted follower state.",
             "Only one leader/entry/quorum at a time; no elections, log divergence, partitions over time or safety proof.",
-            "Four delay patterns with 16-step horizon; no real cluster trace.",
+            f"Four delay patterns with {HORIZON}-step horizon; no real cluster trace.",
         ],
     }
 
