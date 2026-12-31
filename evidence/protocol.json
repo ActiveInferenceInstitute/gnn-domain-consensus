@@ -5,7 +5,7 @@
     "Synthetic three-replica leader/follower timing abstraction, not a full Raft or network protocol simulation.",
     "Probes sample network latency independently from the same delay pattern; they do not inspect uncommitted follower state.",
     "Only one leader/entry/quorum at a time; no elections, log divergence, partitions over time or safety proof.",
-    "Four delay patterns with 16-step horizon; no real cluster trace."
+    "Four delay patterns with 12-step horizon; no real cluster trace."
   ],
   "predictors": {
     "empirical_poll2": "2 latency probes from current delay pattern, smoothed empirical delay distribution, min-of-two commit-time convolution; 2 messages",

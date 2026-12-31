@@ -5,7 +5,7 @@ import unittest
 from pathlib import Path
 
 from consensus_study import study
-from consensus_study.core import HELD_OUT_PATTERNS, PATTERNS, POLICIES, WORLDS_PER_PATTERN
+from consensus_study.core import HELD_OUT_PATTERNS, HORIZON, PATTERNS, POLICIES, WORLDS_PER_PATTERN
 
 
 class ConsensusStudyTests(unittest.TestCase):
@@ -13,6 +13,9 @@ class ConsensusStudyTests(unittest.TestCase):
         protocol = study.collect_protocol()
         self.assertEqual(protocol["reference_protocol"]["held_out_patterns"], list(HELD_OUT_PATTERNS))
         self.assertEqual(protocol["reference_protocol"]["development_pattern"], "fast")
+        self.assertEqual(protocol["reference_protocol"]["horizon_ticks"], HORIZON)
+        self.assertIn(f"{HORIZON}-step horizon", " ".join(protocol["limitations"]))
+        self.assertIn(f"tick 1..{HORIZON} ", protocol["predictors"]["score"])
         self.assertEqual(set(protocol["predictors"]) - {"probe_prior_strength", "outcome_bins", "score"}, set(POLICIES))
         self.assertIn("local_observation_boundary", protocol["reference_protocol"])
         self.assertEqual(protocol["reference_protocol"]["worlds_per_pattern"], WORLDS_PER_PATTERN)

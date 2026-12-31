@@ -354,7 +354,7 @@
         "Synthetic three-replica leader/follower timing abstraction, not a full Raft or network protocol simulation.",
         "Probes sample network latency independently from the same delay pattern; they do not inspect uncommitted follower state.",
         "Only one leader/entry/quorum at a time; no elections, log divergence, partitions over time or safety proof.",
-        "Four delay patterns with 16-step horizon; no real cluster trace."
+        "Four delay patterns with 12-step horizon; no real cluster trace."
       ],
       "predictors": {
         "empirical_poll2": "2 latency probes from current delay pattern, smoothed empirical delay distribution, min-of-two commit-time convolution; 2 messages",
@@ -434,10 +434,10 @@
   },
   "evidence_files_sha256": {
     "analysis.json": "3a5edcc7a6beb8c8b09b1562a368a73278423c2290241439b46f5716f9b87d10",
-    "protocol.json": "c26da966f5f8c1508a632d401fb98bfc16c87331b1f3041ff472e1c379543f61",
+    "protocol.json": "e0bf70de36f8654022a6608ce1550ecdb724832292f2461e899056e6e5074732",
     "reference-checks.json": "f2e92ea8e13894339a5cbd94be8727bc235372f831606de2872b27307e881f83"
   },
-  "evidence_manifest_sha256": "71cd6eb089ec8bb3b6e77842945d7e4a25a874372e61d944d19d561ed9280559",
+  "evidence_manifest_sha256": "b53d67c0960027b9e9dfa4b5b9122f280bcc2b433585df8c9e4b289e4e22d3f5",
   "study": 18,
   "title": "Distributed consensus under delay"
 }
